@@ -1,0 +1,19 @@
+`06_Ca_Duoi_Pantone` — Cá đuối sai hệ Pantone (Smooth, mập mạp đáng yêu)
+- **Tạo hình (bám 5 góc: Front, Underside, Side, 3/4, Top/Back)**:
+  - **Thân & cánh bơi**: Hình thoi/cánh diều bo tròn mềm mại, thân lưng vồng nhẹ, hai đầu cánh hơi **vểnh cong lên trên** theo dạng chữ U mềm mại (nhìn rõ từ góc Front và 3/4). Phía sau gần gốc đuôi có **2 thùy vây bụng nhỏ** bo tròn.
+  - **Đuôi**: Đuôi dài mảnh, thuôn nhọn dần về đầu mút, **uốn cong mềm lên trên và hơi lệch sang một bên**.
+  - **Mặt trên (Top / Front)**:
+    - Có các **đốm tròn/bầu dục màu xanh lam nhạt** áp sát mượt lên bề mặt cánh đỏ (bố trí kích thước lớn nhỏ không đều, hơi bất đối xứng tự nhiên: 2–3 đốm mỗi bên cánh + 1–2 đốm gần sống lưng).
+    - Phía mũi trước có **2 mắt tròn bầu dục nhỏ** màu nâu đen hơi lồi, mỗi mắt gắn **1 chấm sáng phản quang nhỏ màu trắng** (bắt sáng tròn). Giữa hai mắt có **đường miệng cười cong nhỏ** dạng chữ U mềm màu nâu đen.
+  - **Mặt dưới (Underside)**:
+    - Mảng bụng màu xanh lam nhạt nằm gọn bên trong viền thân đỏ san hô chạy quanh rìa cánh.
+    - Chính giữa phần ngực trước có **2 lỗ mũi/chấm mắt nhỏ** màu nâu đen và **miệng cười lượn sóng nhỏ** (dạng chữ `w`).
+    - Hai bên dưới miệng có **2 hàng khe mang** (mỗi bên 5 vạch ngang ngắn bo tròn) màu đỏ sẫm.
+- **Shading**: Smooth shading (Subdivision mượt, thân dày vừa phải, rìa cánh bo tròn không sắc cạnh).
+- **Mã màu HEX (Principled BSDF)**:
+  - Thân trên, cánh bơi, viền rìa cánh & đuôi (Đỏ san hô / Coral Red): `#E54B42`
+  - Mặt bụng dưới & các đốm tròn trên lưng (Xanh lam nhạt / Light Pastel Blue): `#BEE2F3`
+  - Các khe mang dưới bụng & nếp bóng nhấn (Đỏ sẫm / Deep Red): `#B8352E`
+  - Mắt, lỗ mũi dưới bụng & đường miệng cười mặt trên/dưới (Nâu đen / Dark Charcoal): `#2D1A18`
+  - Điểm bắt sáng trên mắt (Trắng / Pure White): `#FFFFFF`
+  - Đặt `Roughness = 0.45–0.55` cho da/bụng/đốm; riêng mắt nâu đen đặt `Roughness = 0.15` để có độ bóng nhẹ tự nhiên.
