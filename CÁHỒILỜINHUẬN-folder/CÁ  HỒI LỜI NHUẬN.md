@@ -1,0 +1,11 @@
+`02_CÁ HỒI LỢI NHUẬN` (Cá vàng đầu xanh có mũi tên – Smooth cách điệu)
+- **Tạo hình**: Thân thon dài dạng thoi mượt mà, hơi nhô ở lưng. Mõm hơi há miệng, hàm dưới/bụng màu trắng. Có **một dải mũi tên xanh lá dạng đường gấp khúc (zigzag) đi lên** đắp nổi ở **cả hai bên hông** (hướng đầu mũi tên chĩa lên về phía đuôi). Có 1 vây lưng tam giác bo góc ở đỉnh + 1 vây mỡ nhỏ phía sau lưng, 1 vây đuôi chẻ 2 nhánh nhọn bo đầu, 2 vây ngực dài, 2 vây bụng nhỏ và 1 vây hậu môn bo tròn. Mắt tròn to viền trắng, con ngươi đen lớn.
+- **Shading**: Smooth shading.
+- **Mã màu HEX**:
+  - Thân chính (Vàng): `#F5C522`
+  - Đầu & mũi tên zigzag nổi hai bên (Xanh lá): `#2EA445`
+  - Vây lưng, vây ngực, vây bụng, vây hậu môn (Cam): `#F16823`
+  - Vây đuôi (Xanh đuôi): `#23A951`
+  - Bụng & hàm dưới (Trắng hơi xám): `#EBF0F5`
+  - Con ngươi (Đen): `#13171B`
+  - Viền mắt (Trắng): `#FFFFFF`
